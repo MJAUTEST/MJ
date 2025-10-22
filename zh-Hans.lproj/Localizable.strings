@@ -1,0 +1,46 @@
+/* 
+  Localizable.strings
+  mjtest
+  
+  Created by apple on 27/4/2025.
+*/
+
+// Navigation
+"events_title" = "活动";
+"account_title" = "账户";
+"offers_title" = "优惠";
+"home_title" = "首页";
+
+// Event related
+"location_label" = "地点";
+"venue_label" = "场馆";
+"guaranteed_label" = "保证金额";
+"entry_fee_label" = "报名费";
+"registration_time" = "报名时间";
+"start_time" = "开始时间";
+"rebuy_label" = "重买";
+"addon_label" = "加买";
+"bounty_label" = "赏金";
+"mahjong_type" = "麻将类型";
+
+// Account related
+"Join Now" = "立即加入";
+"Log In" = "登录";
+"already_member" = "已是会员？";
+"get_card" = "获取卡牌\n开始麻将";
+
+// Home related
+"todays_games" = "今日游戏";
+"championships" = "锦标赛";
+"venue_finals" = "场馆决赛";
+"view_all" = "查看全部";
+
+// Common
+"loading" = "加载中...";
+"no_events" = "此日期无活动";
+"try_different_date" = "请选择其他日期";
+"free" = "免费";
+"language" = "语言";
+"preferences" = "偏好设置";
+"select_destination" = "选择目的地";
+"marketing_communications" = "营销通讯"; 

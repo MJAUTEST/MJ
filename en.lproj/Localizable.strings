@@ -1,0 +1,46 @@
+/* 
+  Localizable.strings
+  mjtest
+  
+  Created by apple on 27/4/2025.
+*/
+
+// Navigation
+"events_title" = "Events";
+"account_title" = "Account";
+"offers_title" = "Offers";
+"home_title" = "Home";
+
+// Event related
+"location_label" = "Location";
+"venue_label" = "Venue";
+"guaranteed_label" = "Guaranteed";
+"entry_fee_label" = "Entry Fee";
+"registration_time" = "Registration Time";
+"start_time" = "Start Time";
+"rebuy_label" = "Rebuy";
+"addon_label" = "Add-on";
+"bounty_label" = "Bounty";
+"mahjong_type" = "Mahjong Type";
+
+// Account related
+"join_now" = "Join Now";
+"log_in" = "Log In";
+"already_member" = "Already a member?";
+"get_card" = "GET A CARD TO\nPLAY MAHJONG";
+
+// Home related
+"todays_games" = "Today's Games";
+"championships" = "Championships";
+"venue_finals" = "Venue Finals";
+"view_all" = "View all";
+
+// Common
+"loading" = "Loading...";
+"no_events" = "No events for this date";
+"try_different_date" = "Try selecting a different date";
+"free" = "Free";
+"language" = "Language";
+"preferences" = "Preferences";
+"select_destination" = "Select Destination";
+"marketing_communications" = "Marketing Communications"; 
